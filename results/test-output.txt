@@ -1,0 +1,15 @@
+test_expired_approval_refused (test_approval.ApprovalNegativeTests.test_expired_approval_refused) ... ok
+test_plan_dedupes_items (test_approval.ApprovalNegativeTests.test_plan_dedupes_items) ... ok
+test_reapply_is_noop (test_approval.ApprovalNegativeTests.test_reapply_is_noop) ... ok
+test_self_approval_refused (test_approval.ApprovalNegativeTests.test_self_approval_refused) ... ok
+test_tampered_plan_refused (test_approval.ApprovalNegativeTests.test_tampered_plan_refused) ... ok
+test_batch_limit_enforced (test_lab.KnockTimer.test_batch_limit_enforced) ... ok
+test_guarded_isolates_poison_and_keeps_others_on_time (test_lab.KnockTimer.test_guarded_isolates_poison_and_keeps_others_on_time) ... ok
+test_negative_not_yet_due_is_not_late (test_lab.KnockTimer.test_negative_not_yet_due_is_not_late) ... ok
+test_negative_on_time_resume_not_flagged (test_lab.KnockTimer.test_negative_on_time_resume_not_flagged) ... ok
+test_oversize_payload_blocks_everything_behind_it_as_reported (test_lab.KnockTimer.test_oversize_payload_blocks_everything_behind_it_as_reported) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.007s
+
+OK

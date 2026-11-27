@@ -1,0 +1,24 @@
+{
+  "workload": {
+    "delayed_steps": 3000,
+    "horizon_h": 4,
+    "poison_payload_bytes": 307200,
+    "poison_due_s": 1800.0
+  },
+  "as_reported": {
+    "steps_resumed_late_over_60s": 2407,
+    "max_lateness_min": 193.0,
+    "dead_lettered": 1
+  },
+  "guarded": {
+    "steps_resumed_late_over_60s": 0,
+    "max_lateness_s": 5.0,
+    "dead_lettered": [
+      "wr_poison"
+    ]
+  },
+  "detection": {
+    "reconciler_first_alert_after_onset_s": 120,
+    "write_up_customer_report_after_onset_min": 161
+  }
+}
